@@ -1,5 +1,3 @@
-# Customer Discovery Summary
-
 For this assignment, we identified and validated the target audience for **ContextHub**.
 
 Through informal conversations, structured interviews, and prototype reaction sessions, we found that our strongest users are not casual single-tool AI users. Our best target audience is **multi-tool technical users** who work on longer projects and regularly switch between tools like Claude, ChatGPT, Gemini, Cursor, and NotebookLM.
