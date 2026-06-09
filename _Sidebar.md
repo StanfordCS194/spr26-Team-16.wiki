@@ -1,7 +1,7 @@
 ### Navigation
 * [[Home]]
 * [[XARPA ContextHub PRD]]
-* [[Customer Discovery]]
+* [[Customer Discovery Summary]]
 * [[Product Video]]
 
 ### Testing Pages
