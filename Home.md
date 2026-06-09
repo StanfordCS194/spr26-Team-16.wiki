@@ -11,7 +11,9 @@
 
 ## Team logo
 
-< img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-16/main/assets/XARPA_logo.png" alt="XARPA logo: stylized X with purple and cyan gradients and wordmark" width="360"/>
+<p align="center">
+  < img src="https://raw.githubusercontent.com/StanfordCS194/spr26-Team-16/main/assets/XARPA_logo.png" alt="XARPA logo: stylized X with purple and cyan gradients and wordmark" width="360"/>
+</p >
 
 ---
 
