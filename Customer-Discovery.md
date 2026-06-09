@@ -1,1 +1,0 @@
-[Link to Customer Discovery Document](https://docs.google.com/document/d/1S4nNEJ860tjUlwD_EZN3oik33lVw40MyBi4IIyz-Urs/edit?usp=sharing)
