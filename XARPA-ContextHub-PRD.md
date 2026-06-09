@@ -6,4 +6,4 @@ Our full Product Requirements Document includes the mission, vision, user proble
 
 ## Deliverable
 
-* [[ContextHub Product Requirements Document](https://docs.google.com/document/d/1JYcy9PVeXdFIzfkd7IDgpPi3q2JEFBTakJVhsRMHQ2k/edit?usp=sharing)](https://docs.google.com/document/d/1JYcy9PVeXdFIzfkd7IDgpPi3q2JEFBTakJVhsRMHQ2k/edit?usp=sharing)
+* [[ContextHub Product Requirements Document](https://docs.google.com/document/d/1JYcy9PVeXdFIzfkd7IDgpPi3q2JEFBTakJVhsRMHQ2k/edit?usp=sharing)]
