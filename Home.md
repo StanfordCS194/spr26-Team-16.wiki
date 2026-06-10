@@ -66,6 +66,7 @@ In two words, we're building a meta-LLM. Its a Github-esque layer for enterprise
 - [User Test Plan](User-Test-Plan)
 - [Midpoint User Testing Writeup](Midpoint-User-Testing-Writeup)
 - [Promo Video](Promo-Video)
+- [Final KPI Measure](Final-KPI-Measure)
 ---
 
 ## Wiki reference links
