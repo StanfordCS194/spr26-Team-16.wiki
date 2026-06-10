@@ -4,4 +4,4 @@ The video introduces our mission and vision, explains the problem of lost AI con
 
 ## Deliverable
 
-- [ContextHub Promo Video](https://youtu.be/HAMjAg9Tq3k)
+- [ContextHub Promo Video](https://youtu.be/LAFq310wiiU)
